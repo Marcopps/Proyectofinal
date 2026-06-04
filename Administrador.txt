@@ -1,0 +1,11 @@
+Administrador
+usuario: admin
+contraseña: admin123
+
+Veterinario
+usuario: veterinario
+contraseña: vet123
+
+Recepcionista
+usuario: recepcion
+contraseña: recep123
